@@ -33,9 +33,9 @@ Interested in Machine Learning, Deep Learning, Neural Networks and AI Engineerin
 | [Fantacalcio Mantra Auction Optimizer](https://github.com/iddadobroc/fantacalcio-mantra-auction-optimizer) | End-to-end decision-support system for the Fantacalcio auction: ML point projections, price modeling, combinatorial squad and formation optimization, Monte Carlo simulation and a live auction dashboard |
 | [Diabetes Hospital Readmission](https://github.com/iddadobroc/Diabetes-Hospital-Readmission-Data-Science-Project) | Predicting 30-day readmission risk for diabetic patients (UCI "Diabetes 130-US hospitals") — NOVA IMS Data Science Bootcamp |
 | [Lisbon Airport Analysis](https://github.com/iddadobroc/Lisbon_Airport_Analysis) | Is Lisbon Airport really over capacity? Cleaning and reconciling Eurostat aviation data (1996–2024) to analyze passenger demand, load factor and route efficiency |
-| [DSML Clustering](https://github.com/iddadobroc/DSML_Group11_Clustering) | Clustering project for the Data Science & Machine Learning course at NOVA IMS |
-| [SpaceX Falcon 9 Analysis](https://github.com/iddadobroc/SpaceX-Falcon-9-Data-Science-Analysis) | Data science project on Falcon 9 launches (IBM Data Science capstone) |
-| [Airbnb Price Prediction](https://github.com/iddadobroc/Airbnb_Price_Prediction) | Regression models for Airbnb listing prices |
+| [Agents Hub](https://github.com/iddadobroc/Agents_Hub) | Mission Control for a fleet of Claude and Grok agents on Linear: claims, shared memory, usage budgets, reviews and a live chat. |
+| [Databricks energy prices](https://github.com/iddadobroc/databricks-energy-prices) | Daily automatic download of EU fuel prices and wholesale electricity prices for a Databricks Data Lakehouse project |
+| [RAG Prototype](https://github.com/iddadobroc/RAG) | A small, dependency-light RAG pipeline that runs entirely on a laptop CPU. It answers questions about a folder of Markdown/text documents with citations to the source files. |
 
 
 ## 🎓 Education & Certifications
