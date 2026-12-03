@@ -1,6 +1,6 @@
 # 👋 Hello!
 
-`Data Curator / Data Scientist`
+`Data & AI`
 
 My focus is where **data engineering, machine learning and AI agents** meet, turning messy, fragmented information into reliable data that people can act on.
 
